@@ -1,12 +1,12 @@
-Swiggy Food Delivery Data Analysis
+### Swiggy Food Delivery Data Analysis
 
-Project Overview
+# Project Overview
 
 This project focuses on analyzing Swiggy food delivery data using Python. The main aim is to understand customer ordering behaviour, food preferences, restaurant performance, delivery efficiency and customer satisfaction.
 
 Exploratory Data Analysis (EDA) is performed to identify useful patterns and insights that can help improve food delivery operations and business performance.
 
-Project Objectives
+# Project Objectives
 
 1. Understand Overall Order and Customer Patterns
 
@@ -36,7 +36,7 @@ Project Objectives
 - Identify popular food categories during different time periods.
 - Suggest ways to improve delivery services, customer satisfaction and business growth.
 
-Dataset Information
+# Dataset Information
 
 The dataset contains 15,000 food delivery order records and includes information about:
 
@@ -56,7 +56,7 @@ The dataset contains 15,000 food delivery order records and includes information
 - Discount
 - Delivery Fee
 
-Tools and Technologies Used
+# Tools and Technologies Used
 
 - Python
 - Jupyter Notebook
@@ -65,7 +65,7 @@ Tools and Technologies Used
 - Matplotlib
 - Seaborn
 
-Project Workflow
+# Project Workflow
 
 1. Import the required Python libraries.
 2. Load the dataset using Pandas.
@@ -77,7 +77,7 @@ Project Workflow
 8. Analyze patterns and relationships.
 9. Summarize insights and provide business recommendations.
 
-Exploratory Data Analysis
+# Exploratory Data Analysis
 
 The analysis includes:
 
@@ -93,7 +93,7 @@ The analysis includes:
 - Hour-wise order trends
 - Food category preferences by time period
 
-Key Insights
+# Key Insights
 
 The project explores the following business insights:
 
@@ -107,7 +107,7 @@ The project explores the following business insights:
 
 The exact numerical findings are available in the Jupyter Notebook visualizations and analysis.
 
-Business Recommendations
+# Business Recommendations
 
 1. Improve delivery efficiency through better route planning.
 2. Allocate more delivery partners during peak ordering hours.
@@ -118,7 +118,7 @@ Business Recommendations
 7. Introduce attractive offers and personalized promotions.
 8. Improve restaurant and delivery partner coordination.
 
-Conclusion
+# Conclusion
 
 This project provides a detailed analysis of Swiggy food delivery data using Python and data visualization techniques.
 
@@ -126,7 +126,7 @@ The analysis helps understand customer preferences, ordering trends, restaurant 
 
 The insights obtained from this project can support better business decisions, improve delivery services, enhance customer experience and contribute to business growth.
 
-Learning Outcomes
+# Learning Outcomes
 
 Through this project, I gained practical experience in:
 
@@ -138,9 +138,10 @@ Through this project, I gained practical experience in:
 - Extracting meaningful insights from data.
 - Presenting data-driven business recommendations.
 
-Author
+# Author
+
 Jowhara E J
 
-Project Type
+# Project Type
 
 Exploratory Data Analysis (EDA) – Python Data Analytics Project
